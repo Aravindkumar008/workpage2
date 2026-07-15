@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+    <style>
+
+
+        .col-md-10{
+            display: grid;
+            background-color: lightgoldenrodyellow;
+            color: black;
+            text-align: center;
+            text-transform: capitalize;
+        }
+
+
+
+    
+         ul li{
+            float: left;
+        }
+        ul{
+            width: 100%;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color:darkgrey;
+            color: white;
+
+        }
+         ul li a{
+            display: block;
+            color: black;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+       
+        ul li a:hover{
+            background-color: :olive:
+            color: whitesmoke;
+            border-radius: 12px;
+            text-transform: uppercase;
+        }
+
+        
+
+
+        .container{
+            width:100%;
+            margin:10px ;
+            background:blanchedalmond;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 0 5px rgba(0, 0, 0, 0.507);
+
+        }
+
+        h1{
+            text-align: center;
+            color: black;
+            background-color: honeydew;
+        }
+        .profile{
+            display:block;
+            width:120px;
+            height:120px;
+            margin:0 auto 20px;
+            border-radius:50%;
+            border:3px solid #0d47a1;
+        }
+
+        label{
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        .radio,
+        .checkbox{
+            margin-top:8px;
+        }
+
+        .radio input,
+        .checkbox input{
+             width:auto;
+             margin-right:5px;
+
+        }
+
+        .buttons{
+           text-align:center;
+           margin-top:20px;
+       }
+
+        button{
+           padding:10px 25px;
+           margin:10px;
+           border:none;
+           border-radius:5px;
+           background:#0d47a1;
+           color:white;
+           cursor:pointer;
+           transition:0.3s;
+        }
+
+        button:hover{
+           background:#1565c0;
+        }
+
+        h2{
+            font-size: 15px;
+            text-transform: capitalize;
+        }
+        
+
+
+       
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <ul>
+            <li><a href="" >Home</a></li>
+            <li><a href="about.html" >about</a></li>
+            <li><a href="" >learning</a></li>
+            <li><a href="" >Contact</a></li>
+            <li><a href="" >information</a></li>
+            <li><a href="" >course details  </a></li>
+            <li><a href="" >News & Events</a></li>
+            <li><a href="" >care & support </a></li>
+            <li><a href="" >join us </a></li>
+            <li><a href="" >Campus life</a></li>
+
+        </ul>
+    </div>
+
+    <br>
+
+    <div class="container">
+        <h1>Students Addmission Application Form </h1>
+        <img src="profile.jpg" alt="profile" class="profile">
+        <h2>Please fill in the college apllication form below if you want to attend our institution. Thankyou </h2>
+    
+    <label>Full name</label>
+    <input type="text" placeholder="Enter your name" required>
+
+    <label>Date of Birth</label>
+    <input type="date" required>
+
+
+    <label>mobile Number</label>
+    <input type="tel" placeholder="Enter your mobile number" required>
+    <label>Gender</label>
+
+
+    <div class="gender">
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">female
+        <input type="radio" name="gender">other
+    </div>
+
+
+     <label>Fathername</label>
+     <input type="text">
+
+     <label>Mothername</label>
+     <input type="text">
+
+     <label>address</label>
+     <textarea rows="3"></textarea>
+
+     <label>Qualification</label>
+     <select>
+        <option>Select</option>
+        <option>B.Sc Computer Science</option>
+        <option>BCA</option>
+        <option>B.Tech</option>
+        <option>B.Com</option>
+        <option>Other</option>
+     </select>
+
+     <label> Enter the email</label>
+     <input type="email">
+
+     <label>Percentage</label>
+     <input type="number" placeholder="Enter percentage">
+
+     <label>Course Applying For</label>
+     <select>
+     <option>Full Stack Development</option>
+     <option>Python Development</option>
+     <option>Software Testing</option>
+     <option>UI/UX Design</option>
+     </select>
+
+     <label>skills</label>
+     <div class="checkbox">
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <input type="checkbox"> Python
+        <input type="checkbox"> Selenium
+     </div>
+
+
+     <label>Declaration</label>
+    <div class="checkbox">
+        <input type="checkbox" required>
+            I hereby declare that the above information is true and correct.
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+    
+
+
+    <div class="container-fluid  mt-4 ms-4 me-4">
+        <div class="rows">
+        <div class="col-md-10">
+           <p>Step 1: Define Necessary FieldsDetermine what information you need to collect to avoid overwhelming the applicant. Essential student information typically includes:Personal Details: Full name, date of birth, gender, and blood group.Contact Information: Student/parent phone number, email address, and residential address.Academic Details: Previous school attended, present grade, and course or subjects chosen.Required Documents: File upload fields for student photos, birth certificates, or ID proofs.
+           </p>
+        </div>
+        <div class="col-md-10">
+            <p>Create Sections: Group related questions together (e.g., "Personal Info" in one section, "Academic History" in another) to keep the form clean and scannable</p>
+        </div>
+        </div>
+
+    
+</body>
+</html>
